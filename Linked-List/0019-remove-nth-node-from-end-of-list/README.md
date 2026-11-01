@@ -7,7 +7,7 @@
 - **Topics:** `Linked List`, `Two Pointers`
 - **Solutions:** `solution.py`
 - **Categories:** `Linked-List`, `Two-Pointers`
-- **Last synced:** 2026-11-01T17:35:52.132Z
+- **Last synced:** 2026-11-01T17:35:58.264Z
 
 ## Approach
 
