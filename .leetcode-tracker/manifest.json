@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-21T15:10:40.525Z",
+  "generatedAt": "2026-11-01T17:35:52.869Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -241,6 +241,66 @@
       ],
       "lastSyncedSubmissionId": "2178056293",
       "updatedAt": "2026-10-21T15:03:42.832Z"
+    },
+    "0019": {
+      "problemId": "0019",
+      "slug": "0019-remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "titleSlug": "remove-nth-node-from-end-of-list",
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "difficulty": "Medium",
+      "officialTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "categories": [
+        "Linked-List",
+        "Two-Pointers"
+      ],
+      "metadataIncomplete": false,
+      "languages": [
+        "python"
+      ],
+      "files": [
+        {
+          "path": "Linked-List/0019-remove-nth-node-from-end-of-list/README.md",
+          "category": "Linked-List",
+          "kind": "readme",
+          "language": null,
+          "hash": "163e685b6747b079542ffa9d205c64a707a502f19d31d8d5f079d6bcd3e391fa",
+          "blobSha": "6727655447983e22bc170849087127dbecfb52d2",
+          "version": 1
+        },
+        {
+          "path": "Linked-List/0019-remove-nth-node-from-end-of-list/solution.py",
+          "category": "Linked-List",
+          "kind": "solution",
+          "language": "python",
+          "hash": "65d22eab9e3b66582d4a1a49247947fb9c1c3bb6395e2e42efad2412194a6ece",
+          "blobSha": "01702adc3e9304aab8c9c64d4b1f97c4c06187b3",
+          "version": 1
+        },
+        {
+          "path": "Two-Pointers/0019-remove-nth-node-from-end-of-list/README.md",
+          "category": "Two-Pointers",
+          "kind": "readme",
+          "language": null,
+          "hash": "163e685b6747b079542ffa9d205c64a707a502f19d31d8d5f079d6bcd3e391fa",
+          "blobSha": "6727655447983e22bc170849087127dbecfb52d2",
+          "version": 1
+        },
+        {
+          "path": "Two-Pointers/0019-remove-nth-node-from-end-of-list/solution.py",
+          "category": "Two-Pointers",
+          "kind": "solution",
+          "language": "python",
+          "hash": "65d22eab9e3b66582d4a1a49247947fb9c1c3bb6395e2e42efad2412194a6ece",
+          "blobSha": "01702adc3e9304aab8c9c64d4b1f97c4c06187b3",
+          "version": 1
+        }
+      ],
+      "lastSyncedSubmissionId": "2187187139",
+      "updatedAt": "2026-11-01T17:35:52.869Z"
     }
   }
 }

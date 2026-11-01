@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-21T21:53:11.370Z",
+  "generatedAt": "2026-11-01T17:35:52.869Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -70,6 +70,16 @@
           "intervalAfterDays": 1
         }
       ]
+    },
+    "0019": {
+      "problemId": "0019",
+      "slug": "0019-remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-11-02T17:35:52.869Z",
+      "currentIntervalDays": 1,
+      "successfulReviews": 0,
+      "history": []
     }
   }
 }
