@@ -7,7 +7,7 @@
 - **Topics:** `Linked List`, `Math`, `Recursion`
 - **Solutions:** `solution.py`
 - **Categories:** `Linked-List`, `Math`, `Recursion`
-- **Last synced:** 2026-12-18T16:03:18.506Z
+- **Last synced:** 2026-12-18T16:03:25.482Z
 
 ## Approach
 
