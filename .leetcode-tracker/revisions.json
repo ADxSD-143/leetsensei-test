@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-01T17:35:58.961Z",
+  "generatedAt": "2026-12-18T16:03:19.665Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -23,10 +23,10 @@
       "problemId": "0005",
       "slug": "0005-longest-palindromic-substring",
       "title": "Longest Palindromic Substring",
-      "lastReviewedAt": "2026-10-21T21:36:01.625Z",
-      "nextReviewAt": "2026-10-28T21:36:01.625Z",
-      "currentIntervalDays": 7,
-      "successfulReviews": 3,
+      "lastReviewedAt": "2026-12-06T17:16:48.723Z",
+      "nextReviewAt": "2026-12-07T17:16:48.723Z",
+      "currentIntervalDays": 1,
+      "successfulReviews": 0,
       "history": [
         {
           "at": "2026-10-21T21:32:41.948Z",
@@ -45,6 +45,12 @@
           "rating": "easy",
           "intervalBeforeDays": 3,
           "intervalAfterDays": 7
+        },
+        {
+          "at": "2026-12-06T17:16:48.723Z",
+          "rating": "again",
+          "intervalBeforeDays": 7,
+          "intervalAfterDays": 1
         }
       ]
     },
@@ -77,6 +83,16 @@
       "title": "Remove Nth Node From End of List",
       "lastReviewedAt": null,
       "nextReviewAt": "2026-11-02T17:35:52.869Z",
+      "currentIntervalDays": 1,
+      "successfulReviews": 0,
+      "history": []
+    },
+    "0002": {
+      "problemId": "0002",
+      "slug": "0002-add-two-numbers",
+      "title": "Add Two Numbers",
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-12-19T16:03:19.665Z",
       "currentIntervalDays": 1,
       "successfulReviews": 0,
       "history": []
